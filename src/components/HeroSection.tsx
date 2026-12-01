@@ -6,106 +6,14 @@ import {
   Download,
   Sparkles,
   Heart,
-  Smile,
-  ShieldCheck,
   Compass,
   MessageCircle,
-  HelpCircle,
-  Play,
-  RotateCcw,
 } from "lucide-react";
-
-interface EmotionItem {
-  id: string;
-  hindi: string;
-  english: string;
-  color: string;
-  bgLight: string;
-  bodySignal: string;
-  bodySignalEn: string;
-  tool: string;
-  toolEn: string;
-  icon: string;
-  dialogueHindi: string;
-  dialogueEn: string;
-}
-
-const emotionList: EmotionItem[] = [
-  {
-    id: "anger",
-    hindi: "गुस्सा / क्रोध",
-    english: "Anger",
-    color: "#D95D39",
-    bgLight: "#FBECE6",
-    bodySignal: "मुट्ठियाँ भींचना, छाती में तेज़ धड़कन, गाल गर्म होना",
-    bodySignalEn: "Clenched fists, rapid heartbeat, warm cheeks",
-    tool: "5-सेकंड की ठंडी सांस + हाथों को ढीला छोड़ना",
-    toolEn: "5-second cooling breath + unclenching palms",
-    icon: "🔥",
-    dialogueHindi: "मुझे गुस्सा आ रहा है, पर मैं चिल्लाऊँगा नहीं। मैं 3 सेकंड रुकूँगा।",
-    dialogueEn: "I feel anger rising, but I won't shout. I will pause for 3 seconds.",
-  },
-  {
-    id: "sadness",
-    hindi: "उदासी / भारीपन",
-    english: "Sadness",
-    color: "#457B67",
-    bgLight: "#EBF2EE",
-    bodySignal: "गले में गाँठ, कंधे झुके हुए, अकेले बैठने का मन",
-    bodySignalEn: "Lump in throat, heavy shoulders, wanting to sit alone",
-    tool: "अपने सुरक्षित साथी या शिक्षक से 'भारीपन' साझा करना",
-    toolEn: "Sharing the 'heavy feeling' with a safe circle companion",
-    icon: "🌧️",
-    dialogueHindi: "मेरा दिल भारी लग रहा है। क्या आप 2 मिनट मेरी बात सुन सकते हैं?",
-    dialogueEn: "My heart feels heavy today. Can you listen to me for 2 minutes?",
-  },
-  {
-    id: "fear",
-    hindi: "डर / घबराहट",
-    english: "Fear / Worry",
-    color: "#E76F51",
-    bgLight: "#FDEEE9",
-    bodySignal: "पेट में हलचल, पैरों में कंपन, तेज़ सांसें",
-    bodySignalEn: "Butterflies in stomach, trembling feet, shallow breathing",
-    tool: "ज़मीन पर दोनों पैर जमाना (5-4-3-2-1 ग्राउंडिंग)",
-    toolEn: "Grounding both feet firmly on the floor + noticing 5 sights",
-    icon: "⚡",
-    dialogueHindi: "मुझे थोड़ा डर लग रहा है, और यह डर होना बिल्कुल सामान्य है।",
-    dialogueEn: "I feel scared right now, and it is completely okay to feel scared.",
-  },
-  {
-    id: "confusion",
-    hindi: "उलझन / समझ न आना",
-    english: "Confusion",
-    color: "#F4A261",
-    bgLight: "#FEF4EB",
-    bodySignal: "माथे पर सिकुड़न, विचारों की तेज़ दौड़, तय न कर पाना",
-    bodySignalEn: "Furrowed brows, racing thoughts, unable to choose",
-    tool: "कागज़ पर भावना का चित्र बनाना या 'पॉज़ बटन' दबाना",
-    toolEn: "Drawing the tangled thoughts or pressing the mental 'Pause Button'",
-    icon: "🌀",
-    dialogueHindi: "मुझे सब उलझा हुआ लग रहा है। मुझे थोड़ा समय चाहिए।",
-    dialogueEn: "Everything feels tangled. I just need a moment to think.",
-  },
-  {
-    id: "joy",
-    hindi: "ख़ुशी / हल्कापन",
-    english: "Joy / Relief",
-    color: "#2A9D8F",
-    bgLight: "#E6F4F1",
-    bodySignal: "चेहरे पर मुस्कान, शरीर में हल्कापन, ऊर्जा का अहसास",
-    bodySignalEn: "Relaxed smile, lightness in chest, vibrant energy",
-    tool: "किसी दोस्त के साथ यह ख़ुशी बांटना और शुक्रिया कहना",
-    toolEn: "Celebrating with a friend and practicing gratitude",
-    icon: "🌱",
-    dialogueHindi: "आज मेरा मन बहुत हल्का और सुरक्षित महसूस कर रहा है।",
-    dialogueEn: "Today my heart feels light, safe, and happy.",
-  },
-];
+import { feelingWordsWall } from "@/data/toolkitData";
 
 export default function HeroSection() {
-  const [selectedEmotion, setSelectedEmotion] = useState<EmotionItem>(
-    emotionList[0]
+  const [selectedEmotion, setSelectedEmotion] = useState(
+    feelingWordsWall[1]
   );
 
   return (
@@ -470,30 +378,34 @@ export default function HeroSection() {
                   </div>
 
                   <p className="mt-3 text-xs sm:text-sm text-[#66584B]">
-                    Click any emotion below to see how MindSaathi helps a child
-                    recognise body cues and express them safely:
+                    From Workshop 3&apos;s 12 Wall Feeling Cards — click any word below to see body cues,
+                    practical tools, and spoken Hindi openers:
                   </p>
 
-                  {/* Emotion Selector Pills */}
-                  <div className="mt-3 grid grid-cols-3 gap-2">
-                    {emotionList.map((item) => {
+                  {/* 12 Feeling Words Selector Pills */}
+                  <div className="mt-3 grid grid-cols-3 gap-1.5">
+                    {feelingWordsWall.map((item) => {
                       const isSelected = selectedEmotion.id === item.id;
                       return (
                         <button
                           key={item.id}
                           type="button"
                           onClick={() => setSelectedEmotion(item)}
-                          className={`flex items-center gap-1.5 px-2.5 py-2 rounded-xl text-xs font-semibold transition-all text-left ${
+                          className={`flex flex-col px-2.5 py-1.5 rounded-xl text-xs transition-all text-left cursor-pointer ${
                             isSelected
                               ? "bg-white text-[#25201B] border-2 shadow-sm font-bold"
-                              : "bg-[#F3EBE0] text-[#5A4E42] border border-transparent hover:bg-white/80"
+                              : "bg-[#F3EBE0] text-[#5A4E42] border border-transparent hover:bg-white/80 font-semibold"
                           }`}
                           style={{
                             borderColor: isSelected ? item.color : "transparent",
                           }}
                         >
-                          <span className="text-base">{item.icon}</span>
-                          <span className="truncate">{item.english}</span>
+                          <span className="font-hindi text-sm leading-tight truncate">
+                            {item.hindi}
+                          </span>
+                          <span className="text-[10px] text-[#7A6C5E] truncate">
+                            {item.english}
+                          </span>
                         </button>
                       );
                     })}
@@ -508,35 +420,32 @@ export default function HeroSection() {
                     }}
                   >
                     <div className="flex items-center justify-between">
-                      <div className="flex items-center gap-2">
-                        <span className="text-2xl">{selectedEmotion.icon}</span>
-                        <div>
-                          <div className="font-hindi font-bold text-base text-[#25201B]">
-                            {selectedEmotion.hindi}
-                          </div>
-                          <div className="text-xs text-[#6A5E52] font-semibold">
-                            {selectedEmotion.english}
-                          </div>
+                      <div>
+                        <div className="font-hindi font-bold text-lg text-[#25201B]">
+                          {selectedEmotion.hindi}
+                        </div>
+                        <div className="text-xs text-[#6A5E52] font-semibold">
+                          {selectedEmotion.english} • {selectedEmotion.group}
                         </div>
                       </div>
                       <span
-                        className="text-xs font-bold px-2 py-1 rounded-md text-white"
+                        className="text-xs font-bold px-2.5 py-1 rounded-md text-white"
                         style={{ backgroundColor: selectedEmotion.color }}
                       >
-                        Flashcard #0{emotionList.indexOf(selectedEmotion) + 1}
+                        Word #{feelingWordsWall.indexOf(selectedEmotion) + 1} / 12
                       </span>
                     </div>
 
                     {/* Body Cue */}
                     <div className="mt-3 pt-3 border-t border-black/10">
                       <span className="text-[11px] font-bold uppercase tracking-wider text-[#7A6450] block">
-                        शरीर में संकेत (Body Signal):
+                        कब व शरीर में संकेत (When & Body Signal):
                       </span>
                       <p className="text-xs font-medium text-[#25201B] mt-0.5 font-hindi">
                         {selectedEmotion.bodySignal}
                       </p>
-                      <p className="text-[11px] text-[#695C50] italic">
-                        ({selectedEmotion.bodySignalEn})
+                      <p className="text-[11px] text-[#695C50] italic font-hindi">
+                        {selectedEmotion.prompt}
                       </p>
                     </div>
 
@@ -545,7 +454,7 @@ export default function HeroSection() {
                       <span className="text-[11px] font-bold uppercase tracking-wider text-[#7A6450] block">
                         आज का उपाय (Practical Tool):
                       </span>
-                      <p className="text-xs font-bold text-[#B54220] mt-0.5">
+                      <p className="text-xs font-bold text-[#B54220] mt-0.5 font-hindi">
                         {selectedEmotion.tool}
                       </p>
                     </div>
@@ -553,22 +462,22 @@ export default function HeroSection() {
                     {/* Spoken Hindi Script Quote */}
                     <div className="mt-3 p-2.5 rounded-lg bg-white/90 border border-black/10 text-xs">
                       <div className="text-[10px] font-bold text-[#8E7E70] uppercase">
-                        बच्चा कैसे बोल सकता है (Relatable Script):
+                        बच्चा कैसे बोल सकता है (Spoken Opener):
                       </div>
                       <p className="mt-1 font-hindi text-[#25201B] font-medium italic">
-                        &ldquo;{selectedEmotion.dialogueHindi}&rdquo;
+                        &ldquo;{selectedEmotion.opener}&rdquo;
                       </p>
                     </div>
                   </div>
                 </div>
 
                 <div className="mt-4 pt-3 border-t border-[#EBDDCE] flex items-center justify-between text-xs text-[#706254]">
-                  <span>Total 16 Emotion Cards in Free Deck</span>
+                  <span>12 Wall Feeling Cards in Printable Pack</span>
                   <a
                     href="#toolkit"
                     className="font-bold text-[#D95D39] hover:underline inline-flex items-center gap-1"
                   >
-                    <span>View Deck</span>
+                    <span>Print Wall Cards</span>
                     <ArrowRight className="w-3 h-3" />
                   </a>
                 </div>

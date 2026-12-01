@@ -1,6 +1,7 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
+import Image from "next/image";
 import {
   Sparkles,
   Quote,
@@ -11,9 +12,23 @@ import {
   Building,
   CheckCircle2,
   ExternalLink,
+  Camera,
+  ChevronLeft,
+  ChevronRight,
 } from "lucide-react";
 
+const ws3Images = Array.from({ length: 13 }, (_, i) => ({
+  src: `/images/workshop-3/ws3-${i + 1}.jpg`,
+  alt: `Workshop 3 (मन की बात) session photo ${i + 1} at the Mumbai shelter home`,
+}));
+
 export default function ImpactSection() {
+  const [ws3Index, setWs3Index] = useState(0);
+
+  const prevWs3 = () =>
+    setWs3Index((prev) => (prev === 0 ? ws3Images.length - 1 : prev - 1));
+  const nextWs3 = () =>
+    setWs3Index((prev) => (prev === ws3Images.length - 1 ? 0 : prev + 1));
   return (
     <section
       id="impact"
@@ -123,6 +138,178 @@ export default function ImpactSection() {
             <span className="text-xs text-[#87786B] italic">
               Note: Exact cumulative statistics are editable placeholders and will be updated as more shelter cohorts complete their sessions.
             </span>
+          </div>
+        </div>
+
+        {/* Workshops in Action Photo Gallery */}
+        <div className="mb-16 max-w-7xl mx-auto">
+          <div className="text-center max-w-xl mx-auto mb-8">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-[#E5D5C2] text-xs font-bold text-[#B54220] uppercase tracking-wider mb-2 shadow-2xs">
+              <Camera className="w-3.5 h-3.5 text-[#D95D39]" />
+              <span>Moments from the Shelter</span>
+            </div>
+            <h3 className="text-2xl sm:text-3xl font-extrabold text-[#25201B]">
+              Workshops in Action
+            </h3>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            {/* Workshop 1 Photo Card */}
+            <div className="paper-card rounded-3xl p-4 sm:p-5 bg-white border-2 border-[#E8DACB] shadow-lg flex flex-col justify-between">
+              <div>
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-3 px-1">
+                  <div>
+                    <h4 className="font-bold text-base text-[#25201B]">
+                      Workshop 1: मेरा मन, मेरा रिएक्शन
+                    </h4>
+                    <p className="text-xs text-[#6A5D50]">
+                      Group photo after the first session
+                    </p>
+                  </div>
+                  <span className="px-2.5 py-0.5 rounded-full bg-[#FBECE6] text-[#B54220] text-[11px] font-bold border border-[#F4CEBF]">
+                    RUKO (रुको)
+                  </span>
+                </div>
+
+                <div className="relative aspect-4/3 rounded-2xl overflow-hidden border border-[#EADFD0] bg-[#FAF5EB]">
+                  <Image
+                    src="/images/workshop-1-group.jpg"
+                    alt="Anya Narayan standing with children at the Mumbai shelter home after Workshop 1 of MindSaathi"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 33vw"
+                    className="object-cover"
+                    priority={false}
+                  />
+                </div>
+              </div>
+
+              <div className="mt-3 px-1 flex items-center justify-between gap-2 text-xs text-[#7A6C5E]">
+                <span className="truncate">
+                  Corner Game &amp; रुको-सोचो-बोलो.
+                </span>
+                <span className="font-hindi font-semibold text-[#B54220] shrink-0">
+                  माइंडसाथी • मुंबई
+                </span>
+              </div>
+            </div>
+
+            {/* Workshop 2 Photo Card */}
+            <div className="paper-card rounded-3xl p-4 sm:p-5 bg-white border-2 border-[#E8DACB] shadow-lg flex flex-col justify-between">
+              <div>
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-3 px-1">
+                  <div>
+                    <h4 className="font-bold text-base text-[#25201B]">
+                      Workshop 2: सही रास्ता, सही फैसला
+                    </h4>
+                    <p className="text-xs text-[#6A5D50]">
+                      Circle discussion at the shelter home
+                    </p>
+                  </div>
+                  <span className="px-2.5 py-0.5 rounded-full bg-[#FEF6DE] text-[#9A6510] text-[11px] font-bold border border-[#F3DEC0]">
+                    SOCHO (सोचो)
+                  </span>
+                </div>
+
+                <div className="relative aspect-4/3 rounded-2xl overflow-hidden border border-[#EADFD0] bg-[#FAF5EB]">
+                  <Image
+                    src="/images/workshop-2-session.jpg"
+                    alt="Anya Narayan facilitating Workshop 2 circle discussion with children seated on the floor at the Mumbai shelter home"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 33vw"
+                    className="object-cover"
+                    priority={false}
+                  />
+                </div>
+              </div>
+
+              <div className="mt-3 px-1 flex items-center justify-between gap-2 text-xs text-[#7A6C5E]">
+                <span className="truncate">
+                  Behaviour Detective &amp; हमारे 7 नियम.
+                </span>
+                <span className="font-hindi font-semibold text-[#9A6510] shrink-0">
+                  माइंडसाथी • मुंबई
+                </span>
+              </div>
+            </div>
+
+            {/* Workshop 3 Interactive 13-Photo Carousel Card */}
+            <div className="paper-card rounded-3xl p-4 sm:p-5 bg-white border-2 border-[#C5DDD1] shadow-lg flex flex-col justify-between">
+              <div>
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-3 px-1">
+                  <div>
+                    <h4 className="font-bold text-base text-[#25201B]">
+                      Workshop 3: मन की बात
+                    </h4>
+                    <p className="text-xs text-[#6A5D50]">
+                      13 photos • Feeling Wall &amp; group activities
+                    </p>
+                  </div>
+                  <span className="px-2.5 py-0.5 rounded-full bg-[#EBF2EE] text-[#265E4C] text-[11px] font-bold border border-[#C5DDD1]">
+                    BOLO (बोलो)
+                  </span>
+                </div>
+
+                <div className="relative aspect-4/3 rounded-2xl overflow-hidden border border-[#EADFD0] bg-[#FAF5EB] group">
+                  <Image
+                    src={ws3Images[ws3Index].src}
+                    alt={ws3Images[ws3Index].alt}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 33vw"
+                    className="object-cover transition-all duration-300"
+                    priority={false}
+                  />
+
+                  {/* Carousel Prev / Next Controls */}
+                  <button
+                    type="button"
+                    onClick={prevWs3}
+                    aria-label="Previous Workshop 3 photo"
+                    className="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-white/90 hover:bg-white text-[#25201B] shadow-md flex items-center justify-center transition-all cursor-pointer"
+                  >
+                    <ChevronLeft className="w-4 h-4" />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={nextWs3}
+                    aria-label="Next Workshop 3 photo"
+                    className="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-white/90 hover:bg-white text-[#25201B] shadow-md flex items-center justify-center transition-all cursor-pointer"
+                  >
+                    <ChevronRight className="w-4 h-4" />
+                  </button>
+
+                  {/* Counter Pill */}
+                  <div className="absolute bottom-2 right-2 px-2.5 py-0.5 rounded-full bg-black/65 text-white text-[11px] font-bold backdrop-blur-xs">
+                    {ws3Index + 1} / {ws3Images.length}
+                  </div>
+                </div>
+
+                {/* Quick Thumbnail Dots */}
+                <div className="mt-2.5 flex items-center justify-center gap-1 flex-wrap">
+                  {ws3Images.map((_, idx) => (
+                    <button
+                      key={idx}
+                      type="button"
+                      onClick={() => setWs3Index(idx)}
+                      aria-label={`View Workshop 3 photo ${idx + 1}`}
+                      className={`h-1.5 rounded-full transition-all cursor-pointer ${
+                        ws3Index === idx
+                          ? "w-4 bg-[#457B67]"
+                          : "w-1.5 bg-[#D8C9B9] hover:bg-[#8E7E70]"
+                      }`}
+                    />
+                  ))}
+                </div>
+              </div>
+
+              <div className="mt-2 px-1 flex items-center justify-between gap-2 text-xs text-[#7A6C5E]">
+                <span className="truncate">
+                  12 Feeling Words &amp; 3 Conversation Openers.
+                </span>
+                <span className="font-hindi font-semibold text-[#265E4C] shrink-0">
+                  माइंडसाथी • मुंबई
+                </span>
+              </div>
+            </div>
           </div>
         </div>
 

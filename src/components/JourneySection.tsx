@@ -43,136 +43,136 @@ const workshops: WorkshopData[] = [
     number: 1,
     hindiTitle: "रुको",
     transliteration: "RUKO",
-    englishTitle: "Stop. Recognise what you are feeling.",
-    tagline: "पहचानो अपने अंदर क्या चल रहा है",
+    englishTitle: "मेरा मन, मेरा रिएक्शन — Stop. Recognise what you are feeling.",
+    tagline: "Understanding why we react the way we do",
     shortDescription:
-      "Introduce children to different emotions and help them recognise what happens when they experience anger, sadness, frustration or happiness.",
+      "Introduce children to the Trigger → Feeling → Reaction → Result cycle through the Corner Game ('आप क्या करते?') and help them recognise their own behavioural patterns.",
     keyLearning:
-      "Emotions begin in our body before they reach our words. Recognising physical signals (tight chest, clenched fists, butterfly stomach) allows us to hit pause before exploding or withdrawing.",
-    takeawayTool: "5-सेकंड की शांत सांस और शरीर की घंटी (Body Signal Alarm)",
+      "एक ही situation थी, लेकिन reactions अलग थे। इसका मतलब reaction situation से नहीं आता, हमारे अंदर से आता है। Feeling गलत नहीं होती — हम अपना Reaction चुन सकते हैं।",
+    takeawayTool: "रुको – सोचो – बोलो + मेरा Reaction Card",
     takeawayToolDetail:
-      "A tactile grounding exercise where children place one palm over their chest and one over their stomach, taking 5 slow breaths while unclenching their hands.",
+      "10-second calm breath ('रुको'), asking 'मुझे सच में चाहिए क्या?' ('सोचो'), speaking calmly with 'मुझे बुरा लगा जब...' ('बोलो'), plus a private Reaction Card that is never collected.",
     themeColor: "#D95D39",
     lightBg: "#FBECE6",
     borderColor: "#F4CEBF",
     badgeColor: "#B54220",
-    ageGroup: "7–15 Years",
-    duration: "60 Minutes",
-    format: "Emotion Flashcard Match + Emotion Charades + Zero Lectures",
+    ageGroup: "10–14 Years",
+    duration: "90 Minutes",
+    format: "Corner Game + 4-Box Cycle + Pair Practice + Private Card",
     flowSteps: [
       {
         minute: "0–10 min",
-        title: "Icebreaker: The Emotion Mirror Game (भाव का आईना)",
-        desc: "Children mimic facial expressions without speaking, laughing together as they normalize showing feelings.",
+        title: "Welcome, Ground Rules & Rapport ('एक अच्छी बात')",
+        desc: "Establish the 3 core rules (यहीं रहेगा, कोई नहीं हँसेगा, 'Pass' का हक़) and warm up with one thing each child does well.",
       },
       {
-        minute: "10–25 min",
-        title: "Flashcard Discovery: 'शरीर की घंटी' (Body Bells)",
-        desc: "Using the 16 MindSaathi flashcards, children map where anger, fear, or sadness physically hits them.",
+        minute: "10–30 min",
+        title: "Activity 1: Corner Game – 'आप क्या करते?'",
+        desc: "4 corners (गुस्सा करना, चुप हो जाना, मज़ाक में टालना, बात करके सुलझाना) across 4 everyday school/friend situations.",
       },
       {
-        minute: "25–45 min",
-        title: "Interactive Story: 'जब समीर को आया गुस्सा' (When Sameer Felt Anger)",
-        desc: "A shelter-relevant story showing what happens when feelings are recognized vs bottled up.",
+        minute: "30–50 min",
+        title: "Activity 2: Trigger → Feeling → Reaction → Result",
+        desc: "Map 'क्या हुआ → अंदर क्या महसूस हुआ → मैंने क्या किया → फिर क्या हुआ' and reframe stubbornness as strength.",
       },
       {
-        minute: "45–60 min",
-        title: "Takeaway Tool Practice & Pocket Card",
-        desc: "Each child tests the 5-second breath tool and receives their take-home pocket card.",
+        minute: "50–90 min",
+        title: "Energiser + 'रुको, सोचो, बोलो' Pair Practice + Mera Reaction Card",
+        desc: "3-round pair practice with relatable prompts, followed by private reflection on Mera Reaction Card (never collected).",
       },
     ],
-    hindiQuote: "जब मुझे पता चलता है कि मुझे गुस्सा आ रहा है, तभी मैं उसे रोक सकता हूँ।",
-    englishQuote: "Only when I realize anger is rising can I choose not to react blindly.",
+    hindiQuote: "ज़िद्दी होना कमज़ोरी नहीं है। ताक़त सही दिशा में लगानी होती है।",
+    englishQuote: "Being strong-willed is not a weakness; strength just needs the right direction.",
   },
   {
     number: 2,
     hindiTitle: "सोचो",
     transliteration: "SOCHO",
-    englishTitle: "Think. Understand your reactions and choices.",
-    tagline: "भावना और प्रतिक्रिया के बीच का फासला",
+    englishTitle: "सही रास्ता, सही फैसला — Think. Understand your reactions and choices.",
+    tagline: "Every choice has a result — and respect is a skill",
     shortDescription:
-      "Help children understand why they react in certain ways, explore the consequences of their choices and discover healthier ways to respond.",
+      "Help children see what happens AFTER a reaction through 'Behaviour Detective' (4 relatable cases) and 'आप क्या करेंगे?' dilemma cards, plus 4 practical 3-second respect habits.",
     keyLearning:
-      "Feeling an emotion is automatic and never wrong. But what we choose to do with that feeling is completely under our control. There is always a 'pause button' between the trigger and the reaction.",
-    takeawayTool: "काल्पनिक 'पॉज़ बटन' और सोच का मोड़ (The 3-Second Pause Button)",
+      "हर बार दो रास्ते होते हैं। और दोनों की एक वजह होती है। मुश्किल ये नहीं है कि सही क्या है — मुश्किल ये है कि सही करना आसान नहीं होता।",
+    takeawayTool: "हमारे 7 नियम + मेरा एक नियम Card + इज्जत 3 Second में",
     takeawayToolDetail:
-      "Children press their thumb against their palm as a physical anchor for a 3-second mental pause before replying, yelling, or walking away.",
+      "Children write, debate, vote on, and sign their own 7 group rules ('मैं नहीं बनाऊंगी — आप बनाएंगे'), pick 1 personal rule for the week, and practice 4 3-second respect actions.",
     themeColor: "#DDA15E",
     lightBg: "#FEF7EB",
     borderColor: "#F3DEC0",
     badgeColor: "#9A6510",
-    ageGroup: "7–15 Years",
-    duration: "60 Minutes",
-    format: "Choice Compass Scenarios + Real Shelter Dilemmas + Group Reflection",
+    ageGroup: "10–14 Years",
+    duration: "60–75 Minutes",
+    format: "Behaviour Detective + Dilemma Cards + इज्जत 3s + 7 Rules Vote",
     flowSteps: [
       {
         minute: "0–10 min",
-        title: "Check-in: The 'Weather Today' Feeling Meter",
-        desc: "Children describe their current mood using weather metaphors (sunny, stormy, cloudy, breezy).",
+        title: "Welcome & Recap (Ask, Do Not Tell)",
+        desc: "Check who tried रुको-सोचो-बोलो — normalizing 'नहीं चला, पहली बार में किसी से नहीं होता।'",
       },
       {
-        minute: "10–30 min",
-        title: "The Choice Fork (रास्ते दो हैं)",
-        desc: "Presenting everyday shelter situations (a snatched pencil, an unfair turn) and exploring Path A (reactive) vs Path B (paused).",
+        minute: "10–28 min",
+        title: "Activity 1: Behaviour Detective (रोहन, सिमरन, कार्तिक, आयशा)",
+        desc: "4 groups analyse 4 fictional cases using the 5-box worksheet, spotting silence, fear, and humour as shields.",
       },
       {
-        minute: "30–45 min",
-        title: "The Magic 'Pause Button' Physical Drill",
-        desc: "Children pair up to practice physical anchoring whenever simulated provocations occur.",
+        minute: "28–45 min",
+        title: "Activity 2 & 3: 'आप क्या करेंगे?' Cards + Rhythm Energiser",
+        desc: "Groups tackle 6 tough dilemmas and must give one good reason for the OTHER choice before deciding.",
       },
       {
-        minute: "45–60 min",
-        title: "Reflecting on Consequences & Booklet Stamping",
-        desc: "Children fill out their takeaway page with their personal 'trigger warning' and their chosen response.",
+        minute: "45–75 min",
+        title: "Activity 4 & 5: इज्जत 3 Second में + हमारे 7 नियम + मेरा एक नियम",
+        desc: "Practice 4 3-second respect actions (नाम, देखना, थैंक यू, सॉरी), then vote on & sign the group's own 7 rules.",
       },
     ],
-    hindiQuote: "गुस्सा आना गलत नहीं है, पर गुस्से में किसी को चोट पहुँचाना मेरी पसंद है।",
-    englishQuote: "Feeling angry is never a mistake, but hurting someone in anger is a choice I can change.",
+    hindiQuote: "जो खुद अपने नियम बना सकता है, वो खुद अपना रास्ता भी बना सकता है।",
+    englishQuote: "Those who can build their own rules can build their own path forward.",
   },
   {
     number: 3,
     hindiTitle: "बोलो",
     transliteration: "BOLO",
-    englishTitle: "Speak. Express what you feel and ask for support.",
-    tagline: "अपने मन की बात कहना और मदद मांगना",
+    englishTitle: "मन की बात — Speak. Express what you feel and ask for support.",
+    tagline: "Saying what is inside — and why it is so hard",
     shortDescription:
-      "Help children understand how to communicate their feelings, identify trusted people and learn how to share when they need help.",
+      "Give children 12 spoken-Hindi feeling words for the shelter wall, normalise why staying silent happens ('हम बोलते क्यों नहीं?'), and practice 3 small conversation openers.",
     keyLearning:
-      "Asking for help and naming vulnerability is a sign of courage, not weakness. Children learn to identify who belongs in their 'Safe Circle' and how to use non-accusatory sentences to express needs.",
-    takeawayTool: "मेरा सुरक्षित घेरा (My Safe Circle Tree) + 3-Step Sharing Script",
+      "जब हमें पता नहीं होता कि अंदर क्या चल रहा है, तब वो सबसे भारी लगता है। नाम मिलने से फीलिंग जाती नहीं है, पर संभालनी आसान हो जाती है। बोलने से सब ठीक नहीं होता, पर अकेले उठाना थोड़ा आसान हो जाता है।",
+    takeawayTool: "12 Wall Feeling Cards + 3 Conversation Openers + मेरी बात Card",
     takeawayToolDetail:
-      "A structured 3-part sentence formula: 'मुझे ___ लग रहा है, क्योंकि ___, और मुझे आपकी ___ में मदद चाहिए।' (I feel ___ because ___, and I need help with ___).",
+      "3 openers: 1) 'मुझे कुछ बताना है। सुन लोगे?' 2) 'मुझे आज अच्छा नहीं लग रहा।' 3) चुपचाप किसी के पास जाकर बैठ जाना — plus a private मेरी बात Card.",
     themeColor: "#457B67",
     lightBg: "#EBF2EE",
     borderColor: "#C5DDD1",
     badgeColor: "#265E4C",
-    ageGroup: "7–15 Years",
+    ageGroup: "10–14 Years",
     duration: "60 Minutes",
-    format: "Safe Circle Tree Drawing + Partner Roleplay + Confidentiality Pledge",
+    format: "12 Wall Words + विकास Case + 3 Openers Pair Practice + मेरी बात Card",
     flowSteps: [
       {
-        minute: "0–10 min",
-        title: "The Trust Circle Warm-up (सुरक्षा का घेरा)",
-        desc: "Affirming that nothing shared in this room will be mocked, repeated, or judged.",
+        minute: "0–8 min",
+        title: "Welcome & Safeguarding Rules",
+        desc: "Affirm that 'Pass' works everywhere and nobody is ever required to share anything personal.",
       },
       {
-        minute: "10–25 min",
-        title: "Mapping 'मेरा सुरक्षित घेरा' (My Safe Circle)",
-        desc: "Each child identifies 3 people they can talk to when things feel overwhelming (caretakers, teachers, peers).",
+        minute: "8–20 min",
+        title: "Activity 1: 'फीलिंग का नाम' (12 Feeling Words on the Wall)",
+        desc: "Introduce 12 words (खुश, गुस्सा, डर, अकेला, चिड़चिड़ा, शर्म, थका-हुआ, जलन, बेचैनी, उम्मीद, बुरा लगना, गर्व) and tape them permanently to the wall.",
       },
       {
-        minute: "25–45 min",
-        title: "The 3-Sentence Magic Key (बात रखने का तरीका)",
-        desc: "Practicing the simple formula to ask for help without crying or shouting in frustration.",
+        minute: "20–34 min",
+        title: "Activity 2: 'हम बोलते क्यों नहीं?' (विकास, 12 साल)",
+        desc: "Explore why Vikas stayed quiet — validating real shelter fears (कोई सुनेगा नहीं, बात फैल जाएगी) without preaching.",
       },
       {
-        minute: "45–60 min",
-        title: "Closing Circle & 'MindSaathi Champion' Ribbon",
-        desc: "Celebrating completion of the 3-part journey with certificates and ongoing community support.",
+        minute: "34–60 min",
+        title: "Activity 3 & 4: 'बात शुरू कैसे करें' + मेरी बात Card",
+        desc: "Practice the 3 openers in pairs (including sitting quietly next to someone), then fill the private मेरी बात Card.",
       },
     ],
-    hindiQuote: "हमें लगा था कि दर्द अकेले सहना पड़ता है। अब हम जानते हैं कि किससे बात करनी है।",
-    englishQuote: "We thought sadness had to be carried alone. Now we know who to speak with.",
+    hindiQuote: "अकेले उठाना मुश्किल होता है; नाम मिल जाए तो फीलिंग संभालनी आसान हो जाती है।",
+    englishQuote: "A feeling you can name is easier to carry than one you cannot.",
   },
 ];
 
@@ -400,11 +400,11 @@ export default function JourneySection() {
                     </button>
 
                     <a
-                      href="#toolkit"
+                      href={`/print/ws${ws.number}-script`}
                       className="inline-flex items-center gap-1.5 text-xs font-bold px-3.5 py-1.5 rounded-full bg-[#FAF0E4] text-[#B54220] hover:bg-[#F3E2D0] border border-[#E8D4BF] transition-all"
                     >
                       <FileText className="w-3.5 h-3.5" />
-                      <span>Download Workshop {ws.number} Hindi Script</span>
+                      <span>Open Workshop {ws.number} Script & Print</span>
                     </a>
                   </div>
                 </div>

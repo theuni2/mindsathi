@@ -15,9 +15,10 @@ import {
   Camera,
   ChevronLeft,
   ChevronRight,
+  Video,
 } from "lucide-react";
 
-const ws3Images = Array.from({ length: 13 }, (_, i) => ({
+const ws3Images = Array.from({ length: 6 }, (_, i) => ({
   src: `/images/workshop-3/ws3-${i + 1}.jpg`,
   alt: `Workshop 3 (मन की बात) session photo ${i + 1} at the Mumbai shelter home`,
 }));
@@ -241,7 +242,7 @@ export default function ImpactSection() {
                       Workshop 3: मन की बात
                     </h4>
                     <p className="text-xs text-[#6A5D50]">
-                      13 photos • Feeling Wall &amp; group activities
+                      6 photos • Feeling Wall &amp; group activities
                     </p>
                   </div>
                   <span className="px-2.5 py-0.5 rounded-full bg-[#EBF2EE] text-[#265E4C] text-[11px] font-bold border border-[#C5DDD1]">
@@ -403,6 +404,98 @@ export default function ImpactSection() {
               </div>
             </div>
           </div>
+
+          {/* Children's Video Reflections */}
+          <div className="mt-10 max-w-5xl mx-auto">
+            <div className="flex items-center justify-center gap-2 mb-5">
+              <span className="p-1.5 rounded-lg bg-[#FBECE6] text-[#D95D39]">
+                <Video className="w-4 h-4" />
+              </span>
+              <h4 className="text-lg sm:text-xl font-extrabold text-[#25201B]">
+                In Their Own Voices (Video Reflections)
+              </h4>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              {[
+                {
+                  src: "/videos/reflection-1.mp4",
+                  label: "Reflection 1",
+                  tag: "Workshop Feedback",
+                },
+                {
+                  src: "/videos/reflection-2.mp4",
+                  label: "Reflection 2",
+                  tag: "Children's Voices",
+                },
+                {
+                  src: "/videos/reflection-3.mp4",
+                  label: "Reflection 3",
+                  tag: "Shelter Session",
+                },
+              ].map((vid, idx) => (
+                <div
+                  key={idx}
+                  className="paper-card rounded-2xl p-4 bg-white border border-[#E8DACB] shadow-md flex flex-col justify-between"
+                >
+                  <div className="relative rounded-xl overflow-hidden bg-[#1E1916] border border-[#EADFD0]">
+                    <video
+                      controls
+                      preload="metadata"
+                      playsInline
+                      className="w-full aspect-9/16 object-cover"
+                      aria-label={`${vid.label} — Children's words from MindSaathi workshop`}
+                    >
+                      <source src={vid.src} type="video/mp4" />
+                      Your browser does not support the video tag.
+                    </video>
+                  </div>
+
+                  <div className="mt-3 px-1 flex items-center justify-between text-xs">
+                    <span className="font-bold text-[#25201B]">{vid.label}</span>
+                    <span className="px-2 py-0.5 rounded-full bg-[#FAF0E4] text-[#B54220] font-semibold text-[11px]">
+                      {vid.tag}
+                    </span>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        {/* Coordinator Video Testimonial */}
+        <div className="mb-16 max-w-3xl mx-auto">
+          <div className="paper-card rounded-3xl p-5 sm:p-8 bg-white border-2 border-[#E8DACB] shadow-lg">
+            <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <div className="flex items-center gap-2">
+                <span className="p-1.5 rounded-lg bg-[#EBF2EE] text-[#265E4C]">
+                  <Video className="w-4 h-4" />
+                </span>
+                <div>
+                  <h3 className="text-lg sm:text-xl font-extrabold text-[#25201B]">
+                    Coordinator&apos;s Video Testimonial
+                  </h3>
+                  <p className="text-xs text-[#6A5D50]">
+                    Feedback from the shelter home coordinator on the MindSaathi workshops
+                  </p>
+                </div>
+              </div>
+              <span className="px-3 py-1 rounded-full bg-[#EBF2EE] text-[#265E4C] text-xs font-bold border border-[#C5DDD1]">
+                Caring Hands, Mumbai
+              </span>
+            </div>
+
+            <div className="relative w-full aspect-4/3 rounded-2xl overflow-hidden border border-[#EADFD0] bg-[#1E1916]">
+              <iframe
+                src="https://drive.google.com/file/d/1tMWtRGcZzFZiPFZtx_ZO4gZy4XH1JQya/preview"
+                title="Shelter Home Coordinator Video Testimonial"
+                className="w-full h-full border-0"
+                allow="autoplay; fullscreen"
+                allowFullScreen
+                loading="lazy"
+              />
+            </div>
+          </div>
         </div>
 
         {/* Our Partners Section */}
@@ -419,15 +512,20 @@ export default function ImpactSection() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-3xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
             {/* Partner 1: Caring Hands */}
-            <div className="paper-card rounded-2xl p-6 bg-white border border-[#E8DACB] flex items-center gap-4">
-              {/* Replaceable Logo Placeholder */}
-              <div className="w-16 h-16 rounded-2xl bg-[#FAF0E4] border border-[#E8D4BF] flex items-center justify-center text-[#B54220] font-black text-xl shrink-0">
-                CH
+            <div className="paper-card rounded-2xl p-6 bg-white border border-[#E8DACB] flex items-center gap-5">
+              <div className="w-28 h-20 rounded-xl bg-white border border-[#EADFD0] p-2 flex items-center justify-center shrink-0 overflow-hidden">
+                <Image
+                  src="/images/partners/caring-hands.png"
+                  alt="Caring Hands – Committed to Social Enrichment logo"
+                  width={220}
+                  height={110}
+                  className="w-full h-full object-contain"
+                />
               </div>
               <div>
-                <div className="flex items-center gap-2">
+                <div className="flex flex-wrap items-center gap-2">
                   <h4 className="font-extrabold text-lg text-[#25201B]">
                     Caring Hands
                   </h4>
@@ -435,23 +533,25 @@ export default function ImpactSection() {
                     Shelter Home Partner
                   </span>
                 </div>
-                <p className="mt-1 text-xs text-[#635548] leading-relaxed">
+                <p className="mt-1.5 text-xs text-[#635548] leading-relaxed">
                   Mumbai shelter home where MindSaathi conducted its foundational workshops directly with children aged 7 to 15.
                 </p>
-                <span className="mt-1.5 inline-block text-[11px] text-[#8C7A6A] italic">
-                  *Official logo placeholder
-                </span>
               </div>
             </div>
 
             {/* Partner 2: Tribes for Good */}
-            <div className="paper-card rounded-2xl p-6 bg-white border border-[#E8DACB] flex items-center gap-4">
-              {/* Replaceable Logo Placeholder */}
-              <div className="w-16 h-16 rounded-2xl bg-[#EBF2EE] border border-[#C5DDD1] flex items-center justify-center text-[#265E4C] font-black text-xl shrink-0">
-                TFG
+            <div className="paper-card rounded-2xl p-6 bg-white border border-[#E8DACB] flex items-center gap-5">
+              <div className="w-28 h-20 rounded-xl bg-white border border-[#EADFD0] p-2 flex items-center justify-center shrink-0 overflow-hidden">
+                <Image
+                  src="/images/partners/tribes-for-good.png"
+                  alt="Tribes for Good logo"
+                  width={200}
+                  height={120}
+                  className="w-full h-full object-contain"
+                />
               </div>
               <div>
-                <div className="flex items-center gap-2">
+                <div className="flex flex-wrap items-center gap-2">
                   <h4 className="font-extrabold text-lg text-[#25201B]">
                     Tribes for Good
                   </h4>
@@ -459,12 +559,9 @@ export default function ImpactSection() {
                     Youth Leadership Platform
                   </span>
                 </div>
-                <p className="mt-1 text-xs text-[#635548] leading-relaxed">
+                <p className="mt-1.5 text-xs text-[#635548] leading-relaxed">
                   Social impact accelerator where Anya previously led wellbeing sessions, providing the spark to create MindSaathi.
                 </p>
-                <span className="mt-1.5 inline-block text-[11px] text-[#8C7A6A] italic">
-                  *Official logo placeholder
-                </span>
               </div>
             </div>
           </div>

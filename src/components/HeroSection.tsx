@@ -29,84 +29,125 @@ export default function HeroSection() {
       />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Top Campaign Badge */}
-        <div className="flex flex-col items-center text-center mb-6">
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/90 border border-[#E8DACB] shadow-xs text-xs font-semibold text-[#874A27] tracking-wide mb-4">
-            <Sparkles className="w-4 h-4 text-[#D95D39]" />
-            <span>A Youth-Led Emotional Wellbeing Initiative Founded in Mumbai</span>
-            <span className="hidden sm:inline text-[#D8CCC0]">|</span>
-            <span className="hidden sm:inline font-hindi text-[#B54220] font-bold">
-              एक नई शुरुआत
-            </span>
+        {/* Top Hero: Content on Left, Video on Right */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          {/* Left Column: Hero Content */}
+          <div className="lg:col-span-7 flex flex-col items-start text-left">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/90 border border-[#E8DACB] shadow-xs text-xs font-semibold text-[#874A27] tracking-wide mb-4">
+              <Sparkles className="w-4 h-4 text-[#D95D39]" />
+              <span>A Youth-Led Emotional Wellbeing Initiative • Mumbai</span>
+              <span className="hidden sm:inline text-[#D8CCC0]">|</span>
+              <span className="hidden sm:inline font-hindi text-[#B54220] font-bold">
+                एक नई शुरुआत
+              </span>
+            </div>
+
+            {/* Hindi Campaign Pillar Chips */}
+            <div className="flex flex-wrap items-center gap-2 mb-5">
+              <span className="font-hindi text-sm sm:text-base font-bold px-3.5 py-1 rounded-2xl bg-[#FBECE6] text-[#B54220] border border-[#F4CEBF] shadow-xs">
+                १. रुकें (Ruko)
+              </span>
+              <span className="text-[#B54220] font-bold">→</span>
+              <span className="font-hindi text-sm sm:text-base font-bold px-3.5 py-1 rounded-2xl bg-[#FEF6DE] text-[#9A7010] border border-[#F4E3AD] shadow-xs">
+                २. सोचें (Socho)
+              </span>
+              <span className="text-[#9A7010] font-bold">→</span>
+              <span className="font-hindi text-sm sm:text-base font-bold px-3.5 py-1 rounded-2xl bg-[#EBF2EE] text-[#265E4C] border border-[#C5DDD1] shadow-xs">
+                ३. बोलें (Bolo)
+              </span>
+            </div>
+
+            {/* Main Headline */}
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#25201B] tracking-tight leading-[1.1]">
+              <span className="text-[#D95D39] font-hindi font-black tracking-normal block">
+                Ruko. Socho. Bolo.
+              </span>
+              <span className="block text-2xl sm:text-3xl lg:text-4xl font-medium text-[#65574A] mt-2">
+                Stop. Think. Speak.
+              </span>
+            </h1>
+
+            {/* Supporting Headline */}
+            <p className="mt-5 text-lg sm:text-xl lg:text-2xl font-serif italic text-[#3F362C] max-w-xl">
+              &ldquo;Every feeling has a name. Every child deserves to know it.&rdquo;
+            </p>
+
+            {/* Supporting Description */}
+            <p className="mt-3 text-sm sm:text-base text-[#5C5044] max-w-xl leading-relaxed">
+              MindSaathi makes emotional wellbeing simple, relatable and accessible
+              through practical tools in everyday spoken Hindi. Built for children aged
+              7–15 in shelter homes.
+            </p>
+
+            {/* Call to Action Buttons */}
+            <div className="mt-7 flex flex-wrap items-center gap-3">
+              <a
+                href="#journey"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#D95D39] text-white font-bold text-sm hover:bg-[#B54220] shadow-md hover:shadow-lg transition-all transform active:scale-95"
+              >
+                <span>Explore Our Journey</span>
+                <ArrowRight className="w-4 h-4" />
+              </a>
+
+              <a
+                href="#toolkit"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white text-[#3E342B] font-bold text-sm border border-[#D9CABB] hover:bg-[#FAF4EB] hover:border-[#C4B2A0] shadow-xs transition-all"
+              >
+                <Download className="w-4 h-4 text-[#D95D39]" />
+                <span>Download Free Resources</span>
+              </a>
+
+              <a
+                href="#join"
+                className="inline-flex items-center gap-2 px-4 py-3 rounded-full bg-[#FAF3E7] text-[#874A27] font-semibold text-sm border border-[#E6D4BF] hover:bg-[#F3E8D3] transition-all"
+              >
+                <Heart className="w-4 h-4 text-[#E76F51]" />
+                <span>Bring to Your Community</span>
+              </a>
+            </div>
           </div>
 
-          {/* Hindi Campaign Pillar Chips */}
-          <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-6">
-            <span className="font-hindi text-base sm:text-lg font-bold px-4 py-1.5 rounded-2xl bg-[#FBECE6] text-[#B54220] border border-[#F4CEBF] shadow-xs">
-              १. रुकें (Ruko)
-            </span>
-            <span className="text-[#B54220] font-bold">→</span>
-            <span className="font-hindi text-base sm:text-lg font-bold px-4 py-1.5 rounded-2xl bg-[#FEF6DE] text-[#9A7010] border border-[#F4E3AD] shadow-xs">
-              २. सोचें (Socho)
-            </span>
-            <span className="text-[#9A7010] font-bold">→</span>
-            <span className="font-hindi text-base sm:text-lg font-bold px-4 py-1.5 rounded-2xl bg-[#EBF2EE] text-[#265E4C] border border-[#C5DDD1] shadow-xs">
-              ३. बोलें (Bolo)
-            </span>
-          </div>
+          {/* Right Column: Hero Video */}
+          <div className="lg:col-span-5">
+            <div className="paper-card rounded-3xl p-4 sm:p-5 border-2 border-[#E8DACB] bg-white shadow-xl">
+              <div className="flex items-center justify-between mb-3 px-1">
+                <span className="text-xs font-bold uppercase tracking-wider text-[#B54220] bg-[#FBECE6] px-3 py-1 rounded-full">
+                  A Safe Circle • सुरक्षित घेरा
+                </span>
+                <span className="font-hindi text-xs font-bold text-[#457B67]">
+                  माइंडसाथी • मुंबई
+                </span>
+              </div>
 
-          {/* Main Headline */}
-          <h1 className="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-[#25201B] tracking-tight leading-[1.1] max-w-5xl">
-            <span className="text-[#D95D39] font-hindi font-black tracking-normal block sm:inline">
-              Ruko. Socho. Bolo.
-            </span>
-            <span className="block text-2xl sm:text-4xl lg:text-5xl font-medium text-[#65574A] mt-2 sm:mt-1">
-              Stop. Think. Speak.
-            </span>
-          </h1>
+              <div className="relative rounded-2xl overflow-hidden bg-[#1E1916] border border-[#EADFD0] shadow-sm">
+                <video
+                  controls
+                  preload="metadata"
+                  playsInline
+                  className="w-full max-h-[420px] object-contain"
+                  aria-label="MindSaathi workshop story video"
+                >
+                  <source src="/videos/hero-story.mp4" type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
+              </div>
 
-          {/* Supporting Headline */}
-          <p className="mt-6 text-xl sm:text-2xl lg:text-3xl font-serif italic text-[#3F362C] max-w-3xl">
-            &ldquo;Every feeling has a name. Every child deserves to know it.&rdquo;
-          </p>
-
-          {/* Supporting Description */}
-          <p className="mt-4 text-base sm:text-lg text-[#5C5044] max-w-2xl leading-relaxed">
-            MindSaathi makes emotional wellbeing simple, relatable and accessible
-            through practical tools in everyday spoken Hindi. Built for children aged
-            7–15 in shelter homes.
-          </p>
-
-          {/* Call to Action Buttons */}
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
-            <a
-              href="#journey"
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#D95D39] text-white font-bold text-sm sm:text-base hover:bg-[#B54220] shadow-md hover:shadow-lg transition-all transform active:scale-95"
-            >
-              <span>Explore Our Journey</span>
-              <ArrowRight className="w-4 h-4" />
-            </a>
-
-            <a
-              href="#toolkit"
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-white text-[#3E342B] font-bold text-sm sm:text-base border border-[#D9CABB] hover:bg-[#FAF4EB] hover:border-[#C4B2A0] shadow-xs transition-all"
-            >
-              <Download className="w-4 h-4 text-[#D95D39]" />
-              <span>Download Free Resources</span>
-            </a>
-
-            <a
-              href="#join"
-              className="inline-flex items-center gap-2 px-5 py-3.5 rounded-full bg-[#FAF3E7] text-[#874A27] font-semibold text-sm sm:text-base border border-[#E6D4BF] hover:bg-[#F3E8D3] transition-all"
-            >
-              <Heart className="w-4 h-4 text-[#E76F51]" />
-              <span>Bring to Your Community</span>
-            </a>
+              <div className="mt-3 px-1 flex flex-wrap items-center justify-between gap-2 text-xs text-[#7A6C5E]">
+                <div className="flex items-center gap-1.5">
+                  <span className="w-2 h-2 rounded-full bg-[#457B67]" />
+                  <span>One Feeling Concept Per Workshop</span>
+                </div>
+                <div className="flex items-center gap-1.5">
+                  <span className="w-2 h-2 rounded-full bg-[#D95D39]" />
+                  <span>One Same-Day Coping Tool</span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
 
-        {/* Visual Storytelling Canvas: Children in Circle Illustration & Interactive Speech Badges */}
-        <div className="mt-12 lg:mt-16 relative">
+        {/* Visual Storytelling Canvas: Spoken Hindi Approach & Interactive Feeling Explorer */}
+        <div className="mt-14 lg:mt-20 relative">
           <div className="paper-card rounded-3xl p-6 sm:p-8 lg:p-10 border border-[#E8DACB] bg-white shadow-xl relative overflow-hidden">
             {/* Background Texture & Subtle Grid Accent */}
             <div
@@ -115,253 +156,45 @@ export default function HeroSection() {
             />
 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-              {/* Left Column: Visual Scene of Children & Story Illustration */}
-              <div className="lg:col-span-7 flex flex-col justify-center">
+              {/* Left Column: Spoken Hindi Philosophy */}
+              <div className="lg:col-span-6 flex flex-col justify-center">
                 <div className="flex items-center justify-between mb-4">
                   <span className="text-xs font-bold uppercase tracking-widest text-[#B54220] bg-[#FBECE6] px-3 py-1 rounded-full">
                     A Safe Circle for Every Child • सुरक्षित घेरा
-                  </span>
-                  <span className="text-xs text-[#827467] font-medium hidden sm:inline">
-                    Interactive • 1-Hour Sessions • No Jargon
                   </span>
                 </div>
 
                 <h2 className="text-2xl sm:text-3xl font-extrabold text-[#25201B] leading-tight">
                   No Clinical Jargon. No Lectures. Just Safe, Everyday Hindi.
                 </h2>
-                <p className="mt-2 text-sm sm:text-base text-[#615447] leading-relaxed">
+                <p className="mt-3 text-sm sm:text-base text-[#615447] leading-relaxed">
                   In shelter homes, emotions often run high while words run out.
                   MindSaathi turns abstract psychology into tangible flashcards,
                   interactive story scenarios, and same-day coping habits.
                 </p>
 
-                {/* SVG Visual Illustration of Children Sharing Feelings */}
-                <div className="mt-6 relative bg-gradient-to-br from-[#FFFBF5] to-[#F7EFE4] rounded-2xl p-6 border border-[#EBDDCE]">
-                  <svg
-                    viewBox="0 0 600 240"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                    className="w-full h-auto drop-shadow-xs"
-                    aria-label="Illustration of children in a supportive circle expressing feelings with speech bubbles"
-                    role="img"
-                  >
-                    {/* Circle Rug / Ground Mat */}
-                    <ellipse
-                      cx="300"
-                      cy="190"
-                      rx="260"
-                      ry="40"
-                      fill="#EFE4D3"
-                      stroke="#E0D1BD"
-                      strokeWidth="2"
-                    />
-
-                    {/* Connecting Empathy Ring */}
-                    <ellipse
-                      cx="300"
-                      cy="190"
-                      rx="210"
-                      ry="30"
-                      stroke="#D95D39"
-                      strokeWidth="2"
-                      strokeDasharray="6 6"
-                      opacity="0.4"
-                    />
-
-                    {/* Child 1 (Left - Priya, expressing sadness & listening) */}
-                    <g transform="translate(100, 70)">
-                      <circle cx="40" cy="40" r="26" fill="#F4A261" />
-                      <circle cx="33" cy="38" r="3" fill="#25201B" />
-                      <circle cx="47" cy="38" r="3" fill="#25201B" />
-                      <path
-                        d="M34 48 Q40 52 46 48"
-                        stroke="#25201B"
-                        strokeWidth="2.5"
-                        strokeLinecap="round"
-                        fill="none"
-                      />
-                      {/* Body */}
-                      <path
-                        d="M15 110 C15 75 65 75 65 110 Z"
-                        fill="#457B67"
-                      />
-                      <rect
-                        x="24"
-                        y="66"
-                        width="32"
-                        height="8"
-                        rx="4"
-                        fill="#376353"
-                      />
-                    </g>
-
-                    {/* Child 2 (Center - Rahul, holding the Pause Card) */}
-                    <g transform="translate(255, 50)">
-                      <circle cx="45" cy="40" r="28" fill="#E9C46A" />
-                      <circle cx="37" cy="38" r="3.5" fill="#25201B" />
-                      <circle cx="53" cy="38" r="3.5" fill="#25201B" />
-                      <path
-                        d="M36 46 Q45 54 54 46"
-                        stroke="#25201B"
-                        strokeWidth="2.5"
-                        strokeLinecap="round"
-                        fill="none"
-                      />
-                      {/* Body */}
-                      <path
-                        d="M15 130 C15 80 75 80 75 130 Z"
-                        fill="#D95D39"
-                      />
-                      {/* Holding Pause Flashcard */}
-                      <rect
-                        x="30"
-                        y="95"
-                        width="30"
-                        height="20"
-                        rx="4"
-                        fill="#FFFFFF"
-                        stroke="#B54220"
-                        strokeWidth="2"
-                      />
-                      <text
-                        x="45"
-                        y="109"
-                        fontSize="9"
-                        fontWeight="bold"
-                        fill="#B54220"
-                        textAnchor="middle"
-                        fontFamily="sans-serif"
-                      >
-                        PAUSE
-                      </text>
-                    </g>
-
-                    {/* Child 3 (Right - Amit, speaking safely) */}
-                    <g transform="translate(410, 70)">
-                      <circle cx="40" cy="40" r="26" fill="#F4A261" />
-                      <circle cx="33" cy="38" r="3" fill="#25201B" />
-                      <circle cx="47" cy="38" r="3" fill="#25201B" />
-                      <path
-                        d="M35 48 Q40 44 45 48"
-                        stroke="#25201B"
-                        strokeWidth="2.5"
-                        strokeLinecap="round"
-                        fill="none"
-                      />
-                      {/* Body */}
-                      <path
-                        d="M15 110 C15 75 65 75 65 110 Z"
-                        fill="#2A9D8F"
-                      />
-                    </g>
-
-                    {/* Expressive Speech Bubbles */}
-                    {/* Bubble 1: RUKO */}
-                    <g transform="translate(70, 15)">
-                      <rect
-                        x="0"
-                        y="0"
-                        width="120"
-                        height="38"
-                        rx="16"
-                        fill="#FFFFFF"
-                        stroke="#D95D39"
-                        strokeWidth="2"
-                      />
-                      <polygon points="40,38 48,48 54,38" fill="#FFFFFF" />
-                      <text
-                        x="60"
-                        y="23"
-                        fontSize="12"
-                        fontWeight="bold"
-                        fill="#B54220"
-                        textAnchor="middle"
-                        fontFamily="sans-serif"
-                      >
-                        रुकें • पहचाने
-                      </text>
-                    </g>
-
-                    {/* Bubble 2: SOCHO */}
-                    <g transform="translate(240, 5)">
-                      <rect
-                        x="0"
-                        y="0"
-                        width="120"
-                        height="38"
-                        rx="16"
-                        fill="#FFFFFF"
-                        stroke="#E76F51"
-                        strokeWidth="2"
-                      />
-                      <polygon points="55,38 60,46 65,38" fill="#FFFFFF" />
-                      <text
-                        x="60"
-                        y="23"
-                        fontSize="12"
-                        fontWeight="bold"
-                        fill="#9A7010"
-                        textAnchor="middle"
-                        fontFamily="sans-serif"
-                      >
-                        सोचें • पॉज़ लें
-                      </text>
-                    </g>
-
-                    {/* Bubble 3: BOLO */}
-                    <g transform="translate(400, 15)">
-                      <rect
-                        x="0"
-                        y="0"
-                        width="130"
-                        height="38"
-                        rx="16"
-                        fill="#FFFFFF"
-                        stroke="#457B67"
-                        strokeWidth="2"
-                      />
-                      <polygon points="75,38 82,48 90,38" fill="#FFFFFF" />
-                      <text
-                        x="65"
-                        y="23"
-                        fontSize="12"
-                        fontWeight="bold"
-                        fill="#265E4C"
-                        textAnchor="middle"
-                        fontFamily="sans-serif"
-                      >
-                        बोलें • share करें
-                      </text>
-                    </g>
-
-                    {/* Small Floating Emotion Icons */}
-                    <circle cx="215" cy="85" r="14" fill="#FEF3D6" />
-                    <text x="215" y="90" fontSize="13" textAnchor="middle">
-                      💭
-                    </text>
-
-                    <circle cx="380" cy="95" r="14" fill="#FBECE6" />
-                    <text x="380" y="100" fontSize="13" textAnchor="middle">
-                      🧡
-                    </text>
-                  </svg>
-
-                  {/* Caption underneath the illustration */}
-                  <div className="mt-3 flex items-center justify-between text-xs text-[#7A6C5E]">
-                    <div className="flex items-center gap-1.5">
-                      <span className="w-2 h-2 rounded-full bg-[#457B67]" />
-                      <span>One Feeling Concept Per Workshop</span>
+                <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div className="p-4 rounded-2xl bg-[#FAF6EE] border border-[#EBDDCE]">
+                    <div className="font-hindi text-sm font-bold text-[#B54220]">
+                      बोलचाल की हिंदी
                     </div>
-                    <div className="flex items-center gap-1.5">
-                      <span className="w-2 h-2 rounded-full bg-[#D95D39]" />
-                      <span>One Same-Day Coping Tool</span>
+                    <p className="mt-1 text-xs text-[#5C5044]">
+                      We say &ldquo;मन का हाल&rdquo; and &ldquo;भरोसा&rdquo; — never heavy textbook clinical terms.
+                    </p>
+                  </div>
+                  <div className="p-4 rounded-2xl bg-[#FAF6EE] border border-[#EBDDCE]">
+                    <div className="font-hindi text-sm font-bold text-[#265E4C]">
+                      बच्चों की भाषा में उपाय
                     </div>
+                    <p className="mt-1 text-xs text-[#5C5044]">
+                      Every card gives a body cue and a simple spoken sentence a child can use the same day.
+                    </p>
                   </div>
                 </div>
               </div>
 
               {/* Right Column: Interactive "Feelings Explorer" Widget */}
-              <div className="lg:col-span-5 bg-[#FAF6EE] rounded-2xl p-5 sm:p-6 border border-[#EBDDCE] flex flex-col justify-between">
+              <div className="lg:col-span-6 bg-[#FAF6EE] rounded-2xl p-5 sm:p-6 border border-[#EBDDCE] flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between pb-3 border-b border-[#EADFD0]">
                     <div className="flex items-center gap-2">

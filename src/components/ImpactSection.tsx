@@ -83,7 +83,7 @@ export default function ImpactSection() {
                 <Calendar className="w-5 h-5" />
               </div>
               <div className="text-3xl sm:text-4xl font-extrabold text-[#25201B] tracking-tight">
-                [3]
+                6+
               </div>
               <div className="mt-1 text-xs sm:text-sm font-bold text-[#9A7010]">
                 Workshops Under Framework
@@ -102,7 +102,7 @@ export default function ImpactSection() {
                 <Layers className="w-5 h-5" />
               </div>
               <div className="text-3xl sm:text-4xl font-extrabold text-[#25201B] tracking-tight">
-                [8]
+                6
               </div>
               <div className="mt-1 text-xs sm:text-sm font-bold text-[#265E4C]">
                 Free Hindi Resources
@@ -292,11 +292,10 @@ export default function ImpactSection() {
                       type="button"
                       onClick={() => setWs3Index(idx)}
                       aria-label={`View Workshop 3 photo ${idx + 1}`}
-                      className={`h-1.5 rounded-full transition-all cursor-pointer ${
-                        ws3Index === idx
+                      className={`h-1.5 rounded-full transition-all cursor-pointer ${ws3Index === idx
                           ? "w-4 bg-[#457B67]"
                           : "w-1.5 bg-[#D8C9B9] hover:bg-[#8E7E70]"
-                      }`}
+                        }`}
                     />
                   ))}
                 </div>

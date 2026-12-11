@@ -1,19 +1,24 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
+import Image from "next/image";
 import {
   Sparkles,
   Quote,
   GraduationCap,
   Heart,
-  BookOpen,
   MapPin,
-  CheckCircle2,
   ArrowRight,
-  User,
+  Award,
+  FileCheck2,
+  X,
+  Eye,
 } from "lucide-react";
 
 export default function StorySection() {
+  const [activeDocModal, setActiveDocModal] = useState<
+    "letter" | "certificate" | null
+  >(null);
   return (
     <section
       id="story"
@@ -54,69 +59,15 @@ export default function StorySection() {
             <div className="lg:col-span-5 flex flex-col items-center">
               <div className="relative w-full max-w-sm">
                 {/* Frame with Soft Drop Shadow & Warm Border */}
-                <div className="relative aspect-4/5 rounded-3xl overflow-hidden border-4 border-[#FAF2E6] bg-gradient-to-b from-[#FBF5ED] via-[#F6ECE0] to-[#EEDCC9] shadow-lg flex flex-col items-center justify-center p-6 text-center group">
-                  {/* Artistic Vector Avatar Placeholder with Emotional Warmth */}
-                  <div className="relative w-44 h-44 rounded-full bg-[#FAF0E2] border-4 border-white shadow-md flex items-center justify-center overflow-hidden mb-4">
-                    <svg
-                      viewBox="0 0 160 160"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                      className="w-full h-full object-cover"
-                      aria-label="Founder portrait placeholder for Anya Narayan"
-                    >
-                      {/* Soft Warm Backdrop */}
-                      <circle cx="80" cy="80" r="80" fill="#FCECE6" />
-                      {/* Gentle Hair & Silhouette Contour */}
-                      <path
-                        d="M38 78C38 48 55 30 80 30C105 30 122 48 122 78C122 96 118 116 118 125L42 125C42 116 38 96 38 78Z"
-                        fill="#3D2E24"
-                      />
-                      {/* Face */}
-                      <path
-                        d="M52 74C52 60 64 50 80 50C96 50 108 60 108 74C108 90 95 106 80 106C65 106 52 90 52 74Z"
-                        fill="#F3C3A0"
-                      />
-                      {/* Hair Framing */}
-                      <path
-                        d="M48 64C56 50 72 44 80 44C88 44 104 50 112 64C114 74 110 82 108 86C104 74 96 68 80 68C64 68 56 74 52 86C50 82 46 74 48 64Z"
-                        fill="#2A1E17"
-                      />
-                      {/* Warm Smile & Features */}
-                      <circle cx="70" cy="74" r="3.5" fill="#2A1E17" />
-                      <circle cx="90" cy="74" r="3.5" fill="#2A1E17" />
-                      <path
-                        d="M72 86 Q80 94 88 86"
-                        stroke="#B54220"
-                        strokeWidth="2.5"
-                        strokeLinecap="round"
-                        fill="none"
-                      />
-                      {/* Warm Cheeks */}
-                      <ellipse cx="64" cy="81" rx="5" ry="3" fill="#E88C7D" opacity="0.5" />
-                      <ellipse cx="96" cy="81" rx="5" ry="3" fill="#E88C7D" opacity="0.5" />
-                      {/* Neck and Jacket */}
-                      <path d="M72 104V116H88V104" fill="#F3C3A0" />
-                      <path
-                        d="M44 140C44 120 60 114 80 114C100 114 116 120 116 140"
-                        fill="#D95D39"
-                      />
-                      <path
-                        d="M80 114V140"
-                        stroke="#B54220"
-                        strokeWidth="2"
-                      />
-                    </svg>
-                  </div>
-
-                  {/* Replaceable Image Banner Note */}
-                  <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/95 border border-[#D8C7B5] text-[11px] font-semibold text-[#7A6450] shadow-2xs">
-                    <User className="w-3.5 h-3.5 text-[#D95D39]" />
-                    <span>Founder Portrait (High-Res Placeholder)</span>
-                  </div>
-
-                  <p className="mt-2 text-xs text-[#827160]">
-                    Official photo will replace this frame seamlessly.
-                  </p>
+                <div className="relative aspect-4/5 rounded-3xl overflow-hidden border-4 border-[#FAF2E6] bg-[#F6ECE0] shadow-lg">
+                  <Image
+                    src="/images/anya-narayan.jpg"
+                    alt="Anya Narayan, Founder of MindSaathi"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 400px"
+                    className="object-cover object-top"
+                    priority={false}
+                  />
                 </div>
 
                 {/* Floating Student-Led Badge */}
@@ -214,7 +165,160 @@ export default function StorySection() {
             </div>
           </div>
         </div>
+
+        {/* Official Recognition, NGO Letter & Fellowship Credentials */}
+        <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
+          {/* Caring Hands NGO Letter */}
+          <div className="paper-card rounded-3xl p-6 bg-white border border-[#E8DACB] shadow-md flex flex-col sm:flex-row gap-5 items-start">
+            <button
+              type="button"
+              onClick={() => setActiveDocModal("letter")}
+              className="relative w-full sm:w-32 aspect-3/4 rounded-xl overflow-hidden border border-[#D8C7B5] bg-[#FAF5EB] shrink-0 group cursor-pointer"
+              aria-label="View full Caring Hands NGO verification letter"
+            >
+              <Image
+                src="/images/proof/caring-hands-letter.jpg"
+                alt="Official letter of appreciation from Caring Hands NGO certifying Anya Narayan's MindSaathi workshops"
+                fill
+                sizes="150px"
+                className="object-cover object-top transition-transform duration-300 group-hover:scale-105"
+              />
+              <span className="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white text-xs font-bold gap-1">
+                <Eye className="w-3.5 h-3.5" />
+                View
+              </span>
+            </button>
+
+            <div className="flex-1">
+              <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#FBECE6] text-[#B54220] text-[11px] font-bold uppercase tracking-wider">
+                <FileCheck2 className="w-3.5 h-3.5" />
+                <span>NGO Verification Letter</span>
+              </div>
+              <h4 className="mt-2 font-extrabold text-lg text-[#25201B]">
+                Caring Hands NGO, Mumbai
+              </h4>
+              <p className="mt-1 text-xs sm:text-sm text-[#5A4E42] leading-relaxed">
+                Official letter certifying that Anya conducted three Hindi wellbeing
+                workshops (<em>&ldquo;Mann Ka Mausam&rdquo;</em> series) on{" "}
+                <strong>6 Aug, 2 Oct &amp; 13 Nov 2026</strong> for{" "}
+                <strong>15–20 children</strong> aged 10–14 years.
+              </p>
+              <p className="mt-2 text-[11px] text-[#7A6C5E]">
+                Signed by Shubham Sambhaji Wandhekar, Project Manager • Caring Hands NGO
+              </p>
+              <button
+                type="button"
+                onClick={() => setActiveDocModal("letter")}
+                className="mt-3 inline-flex items-center gap-1.5 text-xs font-bold text-[#D95D39] hover:underline cursor-pointer"
+              >
+                <Eye className="w-3.5 h-3.5" />
+                <span>Read Full Letter</span>
+              </button>
+            </div>
+          </div>
+
+          {/* TribesforGOOD Junior Fellow Certificate */}
+          <div className="paper-card rounded-3xl p-6 bg-white border border-[#E8DACB] shadow-md flex flex-col sm:flex-row gap-5 items-start">
+            <button
+              type="button"
+              onClick={() => setActiveDocModal("certificate")}
+              className="relative w-full sm:w-36 aspect-4/3 rounded-xl overflow-hidden border border-[#D8C7B5] bg-[#FAF5EB] shrink-0 group cursor-pointer"
+              aria-label="View full TribesforGOOD Junior Fellow Certificate"
+            >
+              <Image
+                src="/images/proof/tribesforgood-certificate.jpg"
+                alt="TribesforGOOD Junior Fellow Certificate of Completion awarded to Anya Narayan"
+                fill
+                sizes="160px"
+                className="object-cover transition-transform duration-300 group-hover:scale-105"
+              />
+              <span className="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white text-xs font-bold gap-1">
+                <Eye className="w-3.5 h-3.5" />
+                View
+              </span>
+            </button>
+
+            <div className="flex-1">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#EBF2EE] text-[#265E4C] text-[11px] font-bold uppercase tracking-wider">
+                  <Award className="w-3.5 h-3.5" />
+                  <span>Fellowship Credential</span>
+                </div>
+                <span className="text-[11px] font-semibold text-[#6A5D50]">
+                  11 June – 23 July 2026
+                </span>
+              </div>
+
+              <h4 className="mt-2 font-extrabold text-lg text-[#25201B]">
+                TribesforGOOD Junior Fellow
+              </h4>
+
+              <p className="mt-1 text-xs sm:text-sm text-[#5A4E42] leading-relaxed">
+                Awarded Certificate of Completion for <strong>35 hours of community service</strong>,
+                empowering <strong>40+ students</strong> through{" "}
+                <em>&ldquo;My Brain, My Way: Understanding ADHD &amp; Learning Differences.&rdquo;</em>
+              </p>
+
+              <p className="mt-2 text-[11px] text-[#7A6C5E]">
+                Signed by Mandeep Kaur (TribesforGOOD), Santosh Phad &amp; Bharathy Tahiliani
+              </p>
+
+              <button
+                type="button"
+                onClick={() => setActiveDocModal("certificate")}
+                className="mt-3 inline-flex items-center gap-1.5 text-xs font-bold text-[#265E4C] hover:underline cursor-pointer"
+              >
+                <Eye className="w-3.5 h-3.5" />
+                <span>View Full Certificate</span>
+              </button>
+            </div>
+          </div>
+        </div>
       </div>
+
+      {/* Modal for Caring Hands Letter or TribesforGOOD Certificate */}
+      {activeDocModal && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label={
+            activeDocModal === "letter"
+              ? "Caring Hands NGO Verification Letter"
+              : "TribesforGOOD Junior Fellow Certificate"
+          }
+          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-xs"
+        >
+          <div className="bg-white rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto p-4 sm:p-6 relative shadow-2xl">
+            <button
+              type="button"
+              onClick={() => setActiveDocModal(null)}
+              aria-label="Close document preview"
+              className="absolute top-4 right-4 z-10 p-2 rounded-full bg-white/90 text-[#25201B] hover:bg-[#FAF0E4] shadow-sm cursor-pointer"
+            >
+              <X className="w-5 h-5" />
+            </button>
+            <div className="relative w-full">
+              {activeDocModal === "letter" ? (
+                <Image
+                  src="/images/proof/caring-hands-letter.jpg"
+                  alt="Official letter from Caring Hands NGO certifying Anya Narayan's MindSaathi workshops"
+                  width={900}
+                  height={1200}
+                  className="w-full h-auto rounded-xl"
+                />
+              ) : (
+                <Image
+                  src="/images/proof/tribesforgood-certificate.jpg"
+                  alt="TribesforGOOD Junior Fellow Certificate of Completion awarded to Anya Narayan"
+                  width={1024}
+                  height={724}
+                  className="w-full h-auto rounded-xl"
+                />
+              )}
+            </div>
+          </div>
+        </div>
+      )}
     </section>
   );
 }
